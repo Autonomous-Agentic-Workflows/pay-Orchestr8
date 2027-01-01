@@ -1,3 +1,5 @@
+> Fork of [solana-foundation/pay](https://github.com/solana-foundation/pay). The upstream README follows unchanged.
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/solana-foundation/pay/raw/main/docs/assets/banner-main-dark.png">
